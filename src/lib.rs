@@ -313,6 +313,7 @@ pub mod canary_power;
 pub mod harness_gap;
 pub mod host_drift;
 pub mod het_passk;
+pub mod bimodal_passk;
 
 pub mod mutate {
     use super::*;

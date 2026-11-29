@@ -1,0 +1,61 @@
+{
+  "beta22_pass_k": [
+    0.516875,
+    0.3133928571428567,
+    0.2078571428571429,
+    0.14707142857142888,
+    0.1099107142857143,
+    0.08625000000000008,
+    0.070625,
+    0.06
+  ],
+  "bimodal_pass_k": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "coin_flip_pass_k": [
+    0.485,
+    0.23053571428571398,
+    0.10598214285714283,
+    0.04599999999999996,
+    0.018303571428571423,
+    0.006428571428571428,
+    0.001875,
+    0.0
+  ],
+  "provenance": {
+    "command": "harnesspin bimodal-passk --seed 7 --tasks 200 --trials 8 --out results/983-bimodal-passk.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T17:58:32Z",
+    "wall_s": 0.000166815
+  },
+  "summary": {
+    "beta22_first_k_below_reference": 3,
+    "beta22_pass_at_1": 0.516875,
+    "beta22_pass_k_at_k5": 0.1099107142857143,
+    "bimodal_first_k_below_reference": null,
+    "bimodal_minus_beta22_at_k5": 0.3900892857142857,
+    "bimodal_pass_at_1": 0.5,
+    "bimodal_pass_k_at_k5": 0.5,
+    "coin_flip_first_k_below_reference": 2,
+    "coin_flip_pass_k_at_k5": 0.018303571428571423,
+    "reference_row": 0.25,
+    "tasks": 200,
+    "trials": 8
+  }
+}

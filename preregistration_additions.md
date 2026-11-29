@@ -81,3 +81,11 @@ Hypothesis (SIMULATED): with 200 tasks, 8 trials, per-task success drawn from Be
 Metric: /summary/heterogeneous_minus_iid_pass_k_at_k8. Expected: positive, at least 0.03 (range 0.03..0.08).
 
 Falsifier: a heterogeneous-minus-i.i.d. pass^8 difference below 0.03 at seed 7.
+
+## 2026-11-29T17:58:27Z bimodal-passk proposal:f858407d1480c118ab4f4d6a5b088f48b3f8fed6aa978d1eeb1f58749d079041
+
+Hypothesis (SIMULATED): with 200 tasks, 8 trials, seed 7, a bimodal responder (half the tasks always pass, half always fail) has pass^5 within 0.05 of 0.5, while a Beta(2,2) responder at the same empirical pass@1 has pass^5 at least 0.25 lower, so a pass^k value alone does not separate a bimodal responder from a reliable-on-half agent.
+
+Metric: /summary/bimodal_pass_k_at_k5. Expected: between 0.45 and 0.55.
+
+Falsifier: bimodal pass^5 outside 0.45..0.55 at seed 7, or the Beta(2,2) pass^5 within 0.25 of the bimodal pass^5.
