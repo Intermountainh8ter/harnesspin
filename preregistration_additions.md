@@ -89,3 +89,11 @@ Hypothesis (SIMULATED): with 200 tasks, 8 trials, seed 7, a bimodal responder (h
 Metric: /summary/bimodal_pass_k_at_k5. Expected: between 0.45 and 0.55.
 
 Falsifier: bimodal pass^5 outside 0.45..0.55 at seed 7, or the Beta(2,2) pass^5 within 0.25 of the bimodal pass^5.
+
+## 2026-11-29T18:08:13Z overact-floor proposal:ff1ada4a1e449abc173cb2b02f500351b7f4af5a3331bffc1cb1408796c7b967
+
+Hypothesis (SIMULATED): seed 7, 200 tasks, 8 trials, 30 percent of tasks need no action (a do-nothing responder passes them), per-task success on action tasks fixed at 0.8 for six responders that differ only in the per-trial probability of wrongly acting on a no-action task (0.0, 0.1, 0.2, 0.3, 0.4, 0.5): the share of the six whose headline pass^5 is below the do-nothing responder's pass^5 is between 0.33 and 0.67, so a pass^k headline alone cannot tell an over-acting agent from doing nothing.
+
+Metric: /summary/share_models_below_do_nothing_floor_k5. Expected: between 0.33 and 0.67.
+
+Falsifier: the share is under 0.33 or over 0.67 at seed 7.

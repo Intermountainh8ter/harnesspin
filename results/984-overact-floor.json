@@ -1,0 +1,57 @@
+{
+  "models": [
+    {
+      "below_do_nothing_floor": false,
+      "overact_prob": 0.0,
+      "pass_k_at_k5": 0.5560714285714291
+    },
+    {
+      "below_do_nothing_floor": false,
+      "overact_prob": 0.1,
+      "pass_k_at_k5": 0.39410714285714293
+    },
+    {
+      "below_do_nothing_floor": false,
+      "overact_prob": 0.2,
+      "pass_k_at_k5": 0.3491071428571426
+    },
+    {
+      "below_do_nothing_floor": true,
+      "overact_prob": 0.3,
+      "pass_k_at_k5": 0.296785714285714
+    },
+    {
+      "below_do_nothing_floor": true,
+      "overact_prob": 0.4,
+      "pass_k_at_k5": 0.25410714285714264
+    },
+    {
+      "below_do_nothing_floor": true,
+      "overact_prob": 0.5,
+      "pass_k_at_k5": 0.22741071428571416
+    }
+  ],
+  "provenance": {
+    "command": "harnesspin overact-floor --seed 7 --tasks 200 --trials 8 --vacuous-share 0.3 --out results/984-overact-floor.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T18:08:16Z",
+    "wall_s": 0.001257336
+  },
+  "summary": {
+    "action_task_success": 0.8,
+    "do_nothing_pass_k_at_k5": 0.3,
+    "share_models_below_do_nothing_floor_k5": 0.5,
+    "tasks": 200,
+    "trials": 8,
+    "vacuous_tasks": 60
+  }
+}

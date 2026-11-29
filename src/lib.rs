@@ -314,6 +314,7 @@ pub mod harness_gap;
 pub mod host_drift;
 pub mod het_passk;
 pub mod bimodal_passk;
+pub mod overact_floor;
 
 pub mod mutate {
     use super::*;
