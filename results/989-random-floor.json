@@ -1,0 +1,68 @@
+{
+  "floor": {
+    "always_act": {
+      "act_prob": 1.0,
+      "pass_k": [
+        0.3075,
+        0.14803571428571438,
+        0.06883928571428569,
+        0.030428571428571412,
+        0.012232142857142853,
+        0.003928571428571427,
+        0.000625,
+        0.0
+      ],
+      "pass_k_at_k8": 0.0
+    },
+    "do_nothing": {
+      "act_prob": 0.0,
+      "pass_k": [
+        0.38,
+        0.38,
+        0.38,
+        0.38,
+        0.38,
+        0.38,
+        0.38,
+        0.38
+      ],
+      "pass_k_at_k8": 0.38
+    },
+    "random": {
+      "act_prob": 0.5,
+      "pass_k": [
+        0.346875,
+        0.1371428571428571,
+        0.05883928571428565,
+        0.02621428571428571,
+        0.011607142857142856,
+        0.004999999999999999,
+        0.001875,
+        0.0
+      ],
+      "pass_k_at_k8": 0.0
+    },
+    "unsolvable_share": 0.38
+  },
+  "provenance": {
+    "command": "harnesspin random-floor --seed 7 --tasks 200 --trials 8 --unsolvable-share 0.38 --out results/989-random-floor.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T18:32:51Z",
+    "wall_s": 0.001564578
+  },
+  "setup": {
+    "solvable_task_success": 0.5,
+    "tasks": 200,
+    "trials": 8,
+    "unsolvable_tasks": 76
+  }
+}

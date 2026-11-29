@@ -97,3 +97,11 @@ Hypothesis (SIMULATED): seed 7, 200 tasks, 8 trials, 30 percent of tasks need no
 Metric: /summary/share_models_below_do_nothing_floor_k5. Expected: between 0.33 and 0.67.
 
 Falsifier: the share is under 0.33 or over 0.67 at seed 7.
+
+## 2026-11-29T18:32:48Z random-floor proposal:1253ad00fd7805a9d9901e804b5651e952b2d5f68f75f84ccfea78cbe020341a
+
+Hypothesis (SIMULATED): with 200 tasks, 8 trials, 0.38 of tasks unsolvable (pass only if the responder does not act), and a random responder that acts with probability 0.5 per trial and succeeds with probability 0.5 on solvable tasks when it acts, the random responder's pass^8 is below 0.01 while the do-nothing responder's pass^8 equals the unsolvable share, so the random policy does not share the do-nothing floor. The always-act responder (success 0.5 on solvable tasks) is also reported.
+
+Metric: /floor/random/pass_k_at_k8. Expected: at most 0.01 (range 0.0..0.01), with do-nothing pass^8 equal to 0.38.
+
+Falsifier: random-responder pass^8 of 0.01 or more at seed 7, or a do-nothing pass^8 different from the unsolvable share.
