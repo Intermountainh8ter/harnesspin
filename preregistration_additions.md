@@ -73,3 +73,11 @@ Model (SIMULATED): each task has a true verdict; each trial on each host flips i
 Metric: /majority_verdict_flip_rate/unpinned. Expected: at least 0.005 (range 0.005..0.05), with the pinned rate lower.
 
 Falsifier: unpinned flip rate below 0.005, or the pinned flip-rate interval overlapping the unpinned interval.
+
+## 2026-11-29T17:44:18Z het-passk proposal:91ba37313a198f5d742df7e1d5a29d8ce290c9b4063618c1a98d1e0dd15fdc41
+
+Hypothesis (SIMULATED): with 200 tasks, 8 trials, per-task success drawn from Beta(2,2) (mean 0.5) at seed 7, the heterogeneous pass^8 exceeds the i.i.d. pass^8 computed from the same empirical mean by at least 0.03, because E[p^k] over a spread of p is larger than (E[p])^k.
+
+Metric: /summary/heterogeneous_minus_iid_pass_k_at_k8. Expected: positive, at least 0.03 (range 0.03..0.08).
+
+Falsifier: a heterogeneous-minus-i.i.d. pass^8 difference below 0.03 at seed 7.
