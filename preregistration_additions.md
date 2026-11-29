@@ -105,3 +105,11 @@ Hypothesis (SIMULATED): with 200 tasks, 8 trials, 0.38 of tasks unsolvable (pass
 Metric: /floor/random/pass_k_at_k8. Expected: at most 0.01 (range 0.0..0.01), with do-nothing pass^8 equal to 0.38.
 
 Falsifier: random-responder pass^8 of 0.01 or more at seed 7, or a do-nothing pass^8 different from the unsolvable share.
+
+## 2026-11-29T21:05:36Z rank-flip proposal:149b6cd632b145715b4825c35614d6062108df159125cb7a0d14fc0b9c2a8cf3
+
+Hypothesis (SIMULATED): with 200 tasks, 20 trials, seed 7, responder A with per-task success Beta(1.4,0.6) (mean 0.70, diffuse) and responder B with Beta(37,13) (mean 0.74, concentrated), B leads A on pass@1 but A leads B on exact pass^k (mean of p^k over the drawn tasks) from some k between 2 and 4, because E[p^k] decays slower for a spread distribution; the coin responder's pass^k is below 0.05 from k=5 and the always-pass row stays 1.0.
+
+Metric: /summary/first_k_rank_flip. Expected: first flip k between 2 and 4.
+
+Falsifier: B leads A at pass@1 and A never leads B at any k up to 20, or the first flip k is outside 2..4 at seed 7.
