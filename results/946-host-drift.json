@@ -1,0 +1,40 @@
+{
+  "majority_verdict_flip_rate": {
+    "intervals_overlap": true,
+    "pinned": 0.017,
+    "pinned_ci95": [
+      0.01,
+      0.026
+    ],
+    "pinned_lower": false,
+    "unpinned": 0.017,
+    "unpinned_ci95": [
+      0.01,
+      0.025
+    ]
+  },
+  "params": {
+    "bootstrap": 1000,
+    "flake": 0.05,
+    "rebuild": 0.01,
+    "runs": 3,
+    "susceptible_share": 0.05,
+    "tasks": 1000
+  },
+  "provenance": {
+    "command": "harnesspin host-drift --seed 7 --tasks 1000 --out results/946-host-drift.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T15:02:13Z",
+    "wall_s": 0.024488005
+  },
+  "simulated": true
+}

@@ -63,3 +63,13 @@ Hypothesis: with 200 tasks, 8 trials, per-task success probabilities drawn from 
 Metric: /pass_k/gap_ratio_at_k8. Expected: increases to at least 1.5 (range 1.5..6.0).
 
 Falsifier: gap_ratio_at_k8 below 1.0 (pass^8 gap not larger than the pass@1 gap) at seed 7.
+
+## 2026-11-29T15:02:06Z host-drift proposal:c9adc40dcce01e372680c4a155b689658ad99aacdd412a48dcb5cfd9a283df05
+
+Hypothesis: In a seeded simulation of 1000 tasks with per-trial flake probability 0.05 and rebuild-grading-change probability 0.01 on 5 percent of tasks, the unpinned three-run majority-verdict flip rate between two hosts is at least 0.005 and the fully pinned flip rate is strictly lower than the unpinned rate, with non-overlapping bootstrap intervals.
+
+Model (SIMULATED): each task has a true verdict; each trial on each host flips it with the flake probability. On the 5 percent susceptible tasks, an unpinned second host additionally flips each trial's grading with probability 0.01 (rebuilt image). Pinned image digest removes that extra term; CPU count and host class have no modelled effect, so the pinned arm differs from unpinned only through the rebuild term. Bootstrap: 1000 task resamples, 95 percent percentile interval.
+
+Metric: /majority_verdict_flip_rate/unpinned. Expected: at least 0.005 (range 0.005..0.05), with the pinned rate lower.
+
+Falsifier: unpinned flip rate below 0.005, or the pinned flip-rate interval overlapping the unpinned interval.
