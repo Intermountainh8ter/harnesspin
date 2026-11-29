@@ -1,0 +1,35 @@
+{
+  "provenance": {
+    "command": "harnesspin polarity-floor --seed 7 --tasks 200 --variants 24 --trials 8 --polarity-sd 0.5 --idio-sd 0.25 --out results/1018-polarity-floor.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T21:09:51Z",
+    "wall_s": 0.007661326
+  },
+  "summary": {
+    "always_comply_spread": 0.0,
+    "closed_form_share": 0.8944271909999159,
+    "coin_spread": 0.010126995911703131,
+    "idio_sd": 0.25,
+    "model_spread": 0.11425516659345038,
+    "never_comply_spread": 0.0,
+    "polarity_floor_share_of_spread": 0.8524617631927139,
+    "polarity_only_spread": 0.09739816076812997,
+    "polarity_sd": 0.5,
+    "share_ci95_bootstrap_tasks": [
+      0.8050286739237774,
+      0.9096809946778781
+    ],
+    "tasks": 200,
+    "trials": 8,
+    "variants": 24
+  }
+}

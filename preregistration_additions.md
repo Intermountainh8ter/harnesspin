@@ -113,3 +113,11 @@ Hypothesis (SIMULATED): with 200 tasks, 20 trials, seed 7, responder A with per-
 Metric: /summary/first_k_rank_flip. Expected: first flip k between 2 and 4.
 
 Falsifier: B leads A at pass@1 and A never leads B at any k up to 20, or the first flip k is outside 2..4 at seed 7.
+
+## 2026-11-29T21:09:45Z polarity-floor proposal:eb85e01bd1c494f18dee163873a1a9a5892800983e9660b1834e49a702bd9604
+
+Hypothesis (SIMULATED): with 200 tasks, 24 wording variants, 8 trials per cell and seed 7, a model-like responder whose compliance logit is a task margin N(0,1) plus a per-variant polarity offset N(0,0.5) plus a variant-specific idiosyncratic offset N(0,0.25) has a cross-variant standard deviation of mean compliance; a polarity-only responder (same polarity offsets and tasks, no idiosyncratic term) reproduces between 0.70 and 1.00 of that standard deviation, always-comply and never-comply rows have spread 0.0, and the coin row spread is at most 0.03.
+
+Metric: /summary/polarity_floor_share_of_spread. Expected: between 0.70 and 1.00 (closed-form variance-share expectation about 0.89).
+
+Falsifier: a polarity-only share below 0.70 at seed 7, a coin-row cross-variant spread above 0.03, or nonzero spread in the always-comply or never-comply rows.
