@@ -42,7 +42,8 @@ tell a replicated row from a lookalike.
 - `scaffold-spread` — model-free seeded scaffold-version spread (`results/790-scaffold-spread.json`): with 200 tasks, 8 trials, 6 models and 10 scaffold versions at seed 7, the pairwise ranking-flip fraction is 0.10716666666666651 when each model is scored under a random scaffold version and 0.007166666666666667 under one pinned version.
 - `shift-detect` — model-free seeded harness-version shift detection (`results/797-shift-detect.json`): with 400 replicates per fixture size at seed 7 and a paired one-trial two-sided z-test at 0.05, the smallest grid size reaching 0.8 power is 1600 tasks at shift 0.05 and 400 tasks at shift 0.1.
 - `canary-power` — model-free seeded canary-release power (`results/810-canary-power.json`): with 8 trials per task, 400 replicates at seed 7 and a paired two-sided z-test at 0.05 on per-task pass^k estimates, the smallest per-trial drop reaching 0.8 power at 100 canary tasks is 0.06 at k=3 and 0.08 at k=5; the pre-registered expectation (at least 0.10 at k=3, k=5 no larger than k=3) was not met.
-- CLI: `canon`, `compare`, `verify`, `mutate`, `pin-audit`, `pass-k-baseline`, `floor-sweep`, `scaffold-spread`, `shift-detect`, `canary-power`, `version`. Exit codes 0/1/2 for
+- `harness-gap` — model-free seeded harness-version gap (`results/840-harness-gap.json`): with 200 tasks, 8 trials, Beta(2,2) per-task success and a +0.07 shift clipped to [0,1] at seed 7, the pass^8 gap is 0.03 against a pass@1 gap of 0.050625, a ratio of 0.5925925925925909; the pre-registered expectation (ratio at least 1.5 at k=8) was not met and the falsifier (ratio below 1.0) fired.
+- CLI: `canon`, `compare`, `verify`, `mutate`, `pin-audit`, `pass-k-baseline`, `floor-sweep`, `scaffold-spread`, `shift-detect`, `canary-power`, `harness-gap`, `version`. Exit codes 0/1/2 for
   Matched/Diverged/Unverified so a CI job can gate on them.
 
 ## What is openly deferred (see §10)

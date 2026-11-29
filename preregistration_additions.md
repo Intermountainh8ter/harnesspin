@@ -55,3 +55,11 @@ Hypothesis: on a seeded synthetic fixture (baseline per-task success p drawn fro
 Metric: /power/min_detectable_drop_k3_n100. Expected: at least 0.10 (range 0.10..0.20, grid value).
 
 Falsifier: min_detectable_drop_k3_n100 below 0.10 on the grid, or the k=5 minimum at 100 tasks above the k=3 minimum.
+
+## 2026-11-29T04:25:37Z harness-gap proposal:dd72167a50a0366b30174e26ec9b2976c0d9978986e7fd3d8bd1c4e53268c190
+
+Hypothesis: with 200 tasks, 8 trials, per-task success probabilities drawn from Beta(2,2) and a harness-version shift of +0.07 clipped to [0,1] on every task, the pass^k gap between versions at k=8 is at least 1.5 times the pass@1 gap.
+
+Metric: /pass_k/gap_ratio_at_k8. Expected: increases to at least 1.5 (range 1.5..6.0).
+
+Falsifier: gap_ratio_at_k8 below 1.0 (pass^8 gap not larger than the pass@1 gap) at seed 7.
