@@ -315,6 +315,7 @@ pub mod host_drift;
 pub mod het_passk;
 pub mod bimodal_passk;
 pub mod interval_coverage;
+pub mod rule_shift;
 pub mod rank_flip;
 pub mod polarity_floor;
 pub mod overact_floor;

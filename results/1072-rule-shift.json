@@ -1,0 +1,52 @@
+{
+  "baseline_pass_rate": 0.512,
+  "config": {
+    "boot": 500,
+    "infra_share": 0.1,
+    "normal_pass": 0.6,
+    "retried_share": 0.2,
+    "retry_pass": 0.6,
+    "timeout_final_ok": 0.5,
+    "timeout_share": 0.08,
+    "transcripts": 1000
+  },
+  "provenance": {
+    "command": "harnesspin rule-shift --seed 7 --transcripts 1000 --boot 500 --out results/1072-rule-shift.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T02:04:19Z",
+    "wall_s": 0.142976331
+  },
+  "shift": {
+    "all_intervals_exclude_zero": true,
+    "errors_excluded": {
+      "ci95_high": 6.34692737430167,
+      "ci95_low": 4.269565217391302,
+      "excludes_zero": true,
+      "pp": 5.249834619625138
+    },
+    "errors_excluded_pp": 5.249834619625138,
+    "retry_any_pass": {
+      "ci95_high": 7.399999999999995,
+      "ci95_low": 4.5999999999999925,
+      "excludes_zero": true,
+      "pp": 5.899999999999994
+    },
+    "retry_any_pass_pp": 5.899999999999994,
+    "timeout_final": {
+      "ci95_high": 4.199999999999998,
+      "ci95_low": 2.0000000000000018,
+      "excludes_zero": true,
+      "pp": 3.0000000000000027
+    },
+    "timeout_final_pp": 3.0000000000000027
+  }
+}

@@ -129,3 +129,11 @@ Hypothesis (SIMULATED): with 200 tasks drawn from Beta(2,2), 400 replicates, 500
 Metric: /interval_coverage/task_bootstrap/n5_k4. Expected: decrease below nominal 0.95, range 0.80 to 0.93.
 
 Falsifier: empirical coverage at n=5, k=4 above 0.93 at seed 7 (including a Wilson interval on coverage lying wholly above 0.93).
+
+## 2026-11-30T02:04:09Z rule-shift proposal:91a3c208d2c5c551922910ab8bca0f0de212dd838d761b8de9f52a0b5da9378a
+
+Hypothesis (SIMULATED): on 1000 seeded transcripts (seed 7) with 10% infra-error rows, 8% timeout rows whose final state is correct in half of cases, and 20% of tasks retried once, excluding infra errors from the denominator shifts the pass rate by between 3 and 7 percentage points relative to the baseline rule set (timeout as fail, infra errors counted as fail, first attempt only), and each of the three rule toggles (timeout scored by final state, infra errors excluded, retry any-pass) shifts the pass rate by a 95% bootstrap interval (500 resamples) that excludes zero, so no single rule is negligible next to the others.
+
+Metric: /shift/errors_excluded_pp. Expected: between 3.0 and 7.0 percentage points (positive), with the 95% bootstrap interval excluding 0.
+
+Falsifier: errors_excluded_pp outside 3.0 to 7.0, or its 95% bootstrap interval includes 0, or any of the three per-rule intervals includes 0.
