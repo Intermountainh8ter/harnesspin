@@ -185,3 +185,11 @@ Hypothesis (SIMULATED): with 1000 tasks whose success probability is Beta(2,2), 
 Metric: /scaffold_change/flip_share_ratio. Expected: near 1.0, within 0.95 to 1.10.
 
 Falsifier: the flip share ratio falls outside 0.95 to 1.10 at seed 7.
+
+## 2026-11-30T06:24:29Z release-flip proposal:0a11b1e21ec13d19a817604b25c3239cfc67e3150c7c04f620b414f9d418e623
+
+Hypothesis (SIMULATED): with 1000 Beta(2,2) tasks, 200 scaffold releases each shifting every task's success probability by one draw from Normal(0, 0.10) clipped to [0,1] (no aggregate gain), one trial per run and seed 7, the per-task verdict flip share between old and new release minus the flip share between two reruns of the old release is positive but below 0.008 (first-order cancellation; residual from clamping at 0 and 1), so a release with no aggregate gain is nearly invisible at the verdict level at one trial.
+
+Metric: /flips/version_minus_rerun_floor. Expected: between 0.0 and 0.008.
+
+Falsifier: version_minus_rerun_floor above 0.008 or below 0.0 in the seeded run.

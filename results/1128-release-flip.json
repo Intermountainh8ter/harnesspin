@@ -1,0 +1,30 @@
+{
+  "config": {
+    "changes": 200,
+    "shift_mean": 0.0,
+    "shift_sd": 0.1,
+    "table": "Beta(2,2)",
+    "tasks": 1000
+  },
+  "flips": {
+    "flip_share_rerun": 0.40068000000000015,
+    "flip_share_version": 0.4009050000000001,
+    "mean_pass_rate_shift": -0.0014950000000000013,
+    "version_minus_rerun_floor": 0.00022499999999997522
+  },
+  "provenance": {
+    "command": "harnesspin release-flip --seed 7 --tasks 1000 --changes 200 --out results/1128-release-flip.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T06:24:36Z",
+    "wall_s": 0.008445901
+  }
+}
