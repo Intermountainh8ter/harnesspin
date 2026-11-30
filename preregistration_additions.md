@@ -145,3 +145,11 @@ Hypothesis (SIMULATED): with 200 tasks, 8 trials per task, 400 replicate runs, s
 Metric: /score_spread/pinned_over_floating (ratio for pinning the largest field). Expected: decrease to about 0.51, within 0.40 to 0.62.
 
 Falsifier: pinned-largest ratio outside 0.40 to 0.62 at seed 7, or the all-pinned ratio above 0.30, or the pinned-nothing control ratio not equal to 1.0.
+
+## 2026-11-30T04:13:59Z version-miss proposal:481bcf23dc828cd35ebba81df2ea309fa5919d6ed1da7a57c923b30dd22c4b2f
+
+Hypothesis (SIMULATED): with 2000 seeded pairs per change class (task version, few-shot setup, max-length setting), per-pair headline-metric shift drawn from Normal(mean 0.03, sd 0.04) and a metric-only absolute tolerance of 0.02, the metric-only comparison accepts (misses) between 0.22 and 0.37 of pairs whose manifests differ in a pinned field (closed form about 0.2957), while the manifest gate flags 1.0 of them and the identical-manifest control is flagged at 0.0.
+
+Metric: /gate/missed_share_metric_only. Expected: near 0.30, within 0.22 to 0.37; manifest gate flag rate 1.0.
+
+Falsifier: missed_share_metric_only outside 0.22 to 0.37, or manifest gate flag rate below 1.0 on any change class.

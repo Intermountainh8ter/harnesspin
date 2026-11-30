@@ -1,0 +1,47 @@
+{
+  "by_class": {
+    "few_shot_setup": {
+      "manifest_gate_flag_rate": 1.0,
+      "missed_share_metric_only": 0.302,
+      "pairs": 2000
+    },
+    "max_length": {
+      "manifest_gate_flag_rate": 1.0,
+      "missed_share_metric_only": 0.283,
+      "pairs": 2000
+    },
+    "task_version": {
+      "manifest_gate_flag_rate": 1.0,
+      "missed_share_metric_only": 0.288,
+      "pairs": 2000
+    }
+  },
+  "config": {
+    "metric_only_abs_tolerance": 0.02,
+    "pairs_per_class": 2000,
+    "shift_mean": 0.03,
+    "shift_sd": 0.04
+  },
+  "gate": {
+    "closed_form_missed_share": 0.29564388711051026,
+    "identical_manifest_control_flag_rate": 0.0,
+    "identical_manifest_control_metric_only_accept_share": 0.2895,
+    "manifest_gate_flag_rate": 1.0,
+    "missed_share_metric_only": 0.291
+  },
+  "provenance": {
+    "command": "harnesspin version-miss --seed 7 --pairs 2000 --out results/1099-version-miss.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T04:14:06Z",
+    "wall_s": 0.038822983
+  }
+}

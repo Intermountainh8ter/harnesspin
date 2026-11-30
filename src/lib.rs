@@ -317,6 +317,7 @@ pub mod bimodal_passk;
 pub mod interval_coverage;
 pub mod rule_shift;
 pub mod field_spread;
+pub mod version_miss;
 pub mod rank_flip;
 pub mod polarity_floor;
 pub mod overact_floor;
