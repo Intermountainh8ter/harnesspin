@@ -1,0 +1,32 @@
+{
+  "config": {
+    "changes": 200,
+    "shift_mean": 0.03,
+    "shift_sd": 0.05,
+    "table": "Beta(2,2)",
+    "tasks": 1000
+  },
+  "provenance": {
+    "command": "harnesspin scaffold-knob --seed 7 --tasks 1000 --changes 200 --out results/1124-scaffold-knob.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T06:01:43Z",
+    "wall_s": 0.003656844
+  },
+  "scaffold_change": {
+    "flip_share_new": 0.40081000000000017,
+    "flip_share_ratio": 1.000324448437656,
+    "flip_share_rerun": 0.40068000000000015,
+    "mean_pass_rate_shift": 0.0301,
+    "rerun_pass_rate_sd": 0.020887601585629693,
+    "shift_exceeds_rerun_sd_share": 0.78
+  }
+}

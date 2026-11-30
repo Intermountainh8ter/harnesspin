@@ -177,3 +177,11 @@ Hypothesis (SIMULATED): with 2000 seeded single tool-set changes drawn uniformly
 Metric: /summary/tool_change_undetected_rate. Expected: near 0.60, within 0.52 to 0.68.
 
 Falsifier: undetected share outside 0.52 to 0.68, or the identical-manifest control flagged above 0.0, at seed 7.
+
+## 2026-11-30T06:01:36Z scaffold-knob proposal:fc207f0660ca6cd3261b5d3c4f9a5de4880248df065a0c01e04bf5d4508873e7
+
+Hypothesis (SIMULATED): with 1000 tasks whose success probability is Beta(2,2), 200 single scaffold-knob changes each shifting every task's success probability by one draw from Normal(0.03, 0.05) clipped to [0,1], one trial per task per run, at seed 7, the mean verdict flip share between the old and new scaffold divided by the mean verdict flip share between two reruns of the old scaffold lies between 0.95 and 1.10 (closed form about 1.0, because a symmetric task table makes the shift invisible to verdict flips), while the pass-rate shift of the changes exceeds the rerun pass-rate standard deviation in a majority of changes.
+
+Metric: /scaffold_change/flip_share_ratio. Expected: near 1.0, within 0.95 to 1.10.
+
+Falsifier: the flip share ratio falls outside 0.95 to 1.10 at seed 7.

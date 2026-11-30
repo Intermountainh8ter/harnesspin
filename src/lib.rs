@@ -321,6 +321,7 @@ pub mod version_miss;
 pub mod param_drift;
 pub mod knob_coverage;
 pub mod tool_drift;
+pub mod scaffold_knob;
 pub mod rank_flip;
 pub mod polarity_floor;
 pub mod overact_floor;
