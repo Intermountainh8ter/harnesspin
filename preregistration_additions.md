@@ -137,3 +137,11 @@ Hypothesis (SIMULATED): on 1000 seeded transcripts (seed 7) with 10% infra-error
 Metric: /shift/errors_excluded_pp. Expected: between 3.0 and 7.0 percentage points (positive), with the 95% bootstrap interval excluding 0.
 
 Falsifier: errors_excluded_pp outside 3.0 to 7.0, or its 95% bootstrap interval includes 0, or any of the three per-rule intervals includes 0.
+
+## 2026-11-30T03:43:30Z field-spread proposal:52df6d2801615eb77f7503e907f9cf6a4b7623cbd89332d164495e03ce91ae91
+
+Hypothesis (SIMULATED): with 200 tasks, 8 trials per task, 400 replicate runs, seed 7, and score effects from three floating fields (harness version, chat template, few-shot layout) drawn N(0,0.06), N(0,0.03) and N(0,0.015) on the pass rate (base 0.5), pinning only the largest-effect field cuts the run-to-run standard deviation of pass rate to between 0.40 and 0.62 of the all-floating value (closed form about 0.51 including trial noise); pinning all three leaves only trial noise (ratio at most 0.30); a pinned-nothing control has ratio 1.0. This is a per-field decomposition distinct from the aggregate ranking-flip study 790-scaffold-spread.
+
+Metric: /score_spread/pinned_over_floating (ratio for pinning the largest field). Expected: decrease to about 0.51, within 0.40 to 0.62.
+
+Falsifier: pinned-largest ratio outside 0.40 to 0.62 at seed 7, or the all-pinned ratio above 0.30, or the pinned-nothing control ratio not equal to 1.0.
