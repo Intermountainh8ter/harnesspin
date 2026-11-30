@@ -161,3 +161,11 @@ Hypothesis (SIMULATED): with 1000 seeded tasks whose required step count is 1 pl
 Metric: /score_change/step_limit. Expected: pass-rate drop between 0.07 and 0.13; no-change control exactly 0.0.
 
 Falsifier: a step-limit score change outside 0.07 to 0.13, or a non-zero no-change rerun change.
+
+## 2026-11-30T05:25:15Z knob-coverage proposal:edb3483e5d09fc1fb75f8d430897a0019421c31aca7bd161b59e6831dcc55f66
+
+Hypothesis (SIMULATED): with 2000 seeded single-knob changes drawn uniformly from a 16-knob inventory in which 9 knobs map to a pinned RunManifest field and 7 (max-turn, timeout, tool set, locale, retry count, output truncation, env var) do not, the manifest gate flags between 0.52 and 0.60 of changes (closed form 0.5625), flags 1.0 of mapped-knob changes and 0.0 of unmapped-knob changes, and a shuffled-manifest random-flag baseline at the same overall rate flags unmapped changes at about the same rate as mapped ones, so the pin check alone leaves a measurable share of harness changes unseen.
+
+Metric: /pin_check/flag_rate_overall. Expected: near 0.5625, within 0.52 to 0.60; unmapped-knob flag rate exactly 0.0.
+
+Falsifier: overall flag rate outside 0.52 to 0.60, any unmapped-knob change flagged, or any mapped-knob change not flagged, at seed 7.

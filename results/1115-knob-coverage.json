@@ -1,0 +1,150 @@
+{
+  "config": {
+    "changes": 2000,
+    "changes_mapped": 1154,
+    "changes_unmapped": 846,
+    "knobs": 16,
+    "mapped_knobs": 9
+  },
+  "per_knob": [
+    {
+      "changes": 128,
+      "flag_rate": 1.0,
+      "flagged": 128,
+      "knob": "harness_version",
+      "mapped": true
+    },
+    {
+      "changes": 142,
+      "flag_rate": 1.0,
+      "flagged": 142,
+      "knob": "task_config",
+      "mapped": true
+    },
+    {
+      "changes": 120,
+      "flag_rate": 1.0,
+      "flagged": 120,
+      "knob": "model_revision",
+      "mapped": true
+    },
+    {
+      "changes": 125,
+      "flag_rate": 1.0,
+      "flagged": 125,
+      "knob": "chat_template",
+      "mapped": true
+    },
+    {
+      "changes": 126,
+      "flag_rate": 1.0,
+      "flagged": 126,
+      "knob": "temperature",
+      "mapped": true
+    },
+    {
+      "changes": 138,
+      "flag_rate": 1.0,
+      "flagged": 138,
+      "knob": "max_tokens",
+      "mapped": true
+    },
+    {
+      "changes": 123,
+      "flag_rate": 1.0,
+      "flagged": 123,
+      "knob": "n_shots",
+      "mapped": true
+    },
+    {
+      "changes": 137,
+      "flag_rate": 1.0,
+      "flagged": 137,
+      "knob": "few_shot_examples",
+      "mapped": true
+    },
+    {
+      "changes": 115,
+      "flag_rate": 1.0,
+      "flagged": 115,
+      "knob": "metrics_requested",
+      "mapped": true
+    },
+    {
+      "changes": 121,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "max_turns",
+      "mapped": false
+    },
+    {
+      "changes": 129,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "timeout",
+      "mapped": false
+    },
+    {
+      "changes": 131,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "tool_set",
+      "mapped": false
+    },
+    {
+      "changes": 129,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "locale",
+      "mapped": false
+    },
+    {
+      "changes": 108,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "retry_count",
+      "mapped": false
+    },
+    {
+      "changes": 112,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "output_truncation",
+      "mapped": false
+    },
+    {
+      "changes": 116,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "knob": "env_var",
+      "mapped": false
+    }
+  ],
+  "pin_check": {
+    "closed_form_overall": 0.5625,
+    "flag_rate_mapped": 1.0,
+    "flag_rate_overall": 0.577,
+    "flag_rate_unmapped": 0.0,
+    "identical_control_flag_rate": 0.0,
+    "unseen_share": 0.423
+  },
+  "provenance": {
+    "command": "harnesspin knob-coverage --seed 7 --changes 2000 --out results/1115-knob-coverage.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T05:25:23Z",
+    "wall_s": 0.009526769
+  },
+  "shuffled_baseline": {
+    "flag_rate_mapped": 0.5823223570190641,
+    "flag_rate_unmapped": 0.5543735224586288
+  }
+}
