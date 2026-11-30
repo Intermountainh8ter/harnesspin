@@ -121,3 +121,11 @@ Hypothesis (SIMULATED): with 200 tasks, 24 wording variants, 8 trials per cell a
 Metric: /summary/polarity_floor_share_of_spread. Expected: between 0.70 and 1.00 (closed-form variance-share expectation about 0.89).
 
 Falsifier: a polarity-only share below 0.70 at seed 7, a coin-row cross-variant spread above 0.03, or nonzero spread in the always-comply or never-comply rows.
+
+## 2026-11-30T00:40:00Z interval-coverage proposal:64faa2b8073c85896b38ddd035b62b160e6865cfcdb4c87b59633c3f5711db56
+
+Hypothesis (SIMULATED): with 200 tasks drawn from Beta(2,2), 400 replicates, 500 bootstrap resamples and seed 7, a nominal 95% task-level percentile bootstrap interval on the unbiased pass^k estimator (C(c,k)/C(n,k) per task) at n=5 trials per task and k=4 covers the exact pass^k of the drawn tasks (mean of p^k) in at most 0.93 of replicates, so nominal 95% intervals undercover at few trials. Coin-flip and always-pass rows are reported as degenerate controls.
+
+Metric: /interval_coverage/task_bootstrap/n5_k4. Expected: decrease below nominal 0.95, range 0.80 to 0.93.
+
+Falsifier: empirical coverage at n=5, k=4 above 0.93 at seed 7 (including a Wilson interval on coverage lying wholly above 0.93).

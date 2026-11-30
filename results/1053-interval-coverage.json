@@ -1,0 +1,53 @@
+{
+  "config": {
+    "boot": 500,
+    "k": 4,
+    "nominal": 0.95,
+    "replicates": 400,
+    "tasks": 200,
+    "trials": 5
+  },
+  "interval_coverage": {
+    "always_pass": {
+      "coverage": 1.0,
+      "mean_width": 0.0,
+      "replicates": 400,
+      "wilson_95_high": 1.0,
+      "wilson_95_low": 0.9904873594003194
+    },
+    "coin_flip": {
+      "coverage": 0.9375,
+      "mean_width": 0.04979999999999995,
+      "replicates": 400,
+      "wilson_95_high": 0.9573111565641887,
+      "wilson_95_low": 0.9093652829110908
+    },
+    "task_bootstrap": {
+      "n5_k4": 0.98
+    },
+    "task_bootstrap_detail": {
+      "n5_k4": {
+        "coverage": 0.98,
+        "mean_width": 0.08365000000000004,
+        "replicates": 400,
+        "wilson_95_high": 0.9898317354020845,
+        "wilson_95_low": 0.9610361296222221
+      }
+    }
+  },
+  "provenance": {
+    "command": "harnesspin interval-coverage --seed 7 --tasks 200 --replicates 400 --boot 500 --out results/1053-interval-coverage.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T00:40:03Z",
+    "wall_s": 4.183122815
+  }
+}
