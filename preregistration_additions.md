@@ -153,3 +153,11 @@ Hypothesis (SIMULATED): with 2000 seeded pairs per change class (task version, f
 Metric: /gate/missed_share_metric_only. Expected: near 0.30, within 0.22 to 0.37; manifest gate flag rate 1.0.
 
 Falsifier: missed_share_metric_only outside 0.22 to 0.37, or manifest gate flag rate below 1.0 on any change class.
+
+## 2026-11-30T04:50:24Z param-drift proposal:5b276330557048efbe29af13e3f1d59d5d99898d15cd30bf6ef93db190d706e4
+
+Hypothesis (SIMULATED): with 1000 seeded tasks whose required step count is 1 plus Poisson(14), a deterministic scripted agent passes a task iff its step count is within the step limit; lowering only the step limit from 20 to 18 reduces the pass rate by 0.07 to 0.13 (closed form about 0.0975), while the no-change rerun shows exactly 0.0 change and the manifest gate flags the drifted pair. Output-truncation and retry-count drifts are reported as secondary, unregistered parameters.
+
+Metric: /score_change/step_limit. Expected: pass-rate drop between 0.07 and 0.13; no-change control exactly 0.0.
+
+Falsifier: a step-limit score change outside 0.07 to 0.13, or a non-zero no-change rerun change.

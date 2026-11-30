@@ -1,0 +1,46 @@
+{
+  "baseline_pass_rate": 0.719,
+  "closed_form_step_limit": 0.0962944405226297,
+  "config": {
+    "attempt_success_p": 0.8,
+    "output_limit": [
+      800,
+      700
+    ],
+    "retries": [
+      2,
+      1
+    ],
+    "step_limit": [
+      20,
+      18
+    ],
+    "step_mean": 14.0,
+    "tasks": 1000
+  },
+  "manifest_gate": {
+    "drifted_pair_flagged": true,
+    "identical_pair_flagged": false
+  },
+  "provenance": {
+    "command": "harnesspin param-drift --seed 7 --tasks 1000 --out results/1106-param-drift.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T04:50:47Z",
+    "wall_s": 0.000364358
+  },
+  "score_change": {
+    "no_change_rerun": 0.0,
+    "output_truncation": 0.11199999999999999,
+    "retry_count": 0.019000000000000017,
+    "step_limit": 0.06899999999999995
+  }
+}
