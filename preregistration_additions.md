@@ -169,3 +169,11 @@ Hypothesis (SIMULATED): with 2000 seeded single-knob changes drawn uniformly fro
 Metric: /pin_check/flag_rate_overall. Expected: near 0.5625, within 0.52 to 0.60; unmapped-knob flag rate exactly 0.0.
 
 Falsifier: overall flag rate outside 0.52 to 0.60, any unmapped-knob change flagged, or any mapped-knob change not flagged, at seed 7.
+
+## 2026-11-30T05:41:59Z tool-drift proposal:46baec53397586e0cd3ecbdd83ce5937a3ef1efb0ed46d0c4e91678021d15be8
+
+Hypothesis (SIMULATED): with 2000 seeded single tool-set changes drawn uniformly from five kinds (add, remove, rename, reorder, re-describe a tool), where only add and remove alter the pinned task field and rename, reorder and re-describe leave every pinned manifest field unchanged, the manifest gate misses a share of changes between 0.52 and 0.68 (closed form 0.6), while the identical-manifest control is flagged at 0.0.
+
+Metric: /summary/tool_change_undetected_rate. Expected: near 0.60, within 0.52 to 0.68.
+
+Falsifier: undetected share outside 0.52 to 0.68, or the identical-manifest control flagged above 0.0, at seed 7.

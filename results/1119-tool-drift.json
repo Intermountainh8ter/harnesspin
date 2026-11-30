@@ -1,0 +1,64 @@
+{
+  "config": {
+    "changes": 2000,
+    "kinds": 5
+  },
+  "per_kind": [
+    {
+      "alters_pinned_field": true,
+      "changes": 384,
+      "flag_rate": 1.0,
+      "flagged": 384,
+      "kind": "add"
+    },
+    {
+      "alters_pinned_field": true,
+      "changes": 389,
+      "flag_rate": 1.0,
+      "flagged": 389,
+      "kind": "remove"
+    },
+    {
+      "alters_pinned_field": false,
+      "changes": 418,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "kind": "rename"
+    },
+    {
+      "alters_pinned_field": false,
+      "changes": 415,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "kind": "reorder"
+    },
+    {
+      "alters_pinned_field": false,
+      "changes": 394,
+      "flag_rate": 0.0,
+      "flagged": 0,
+      "kind": "re_describe"
+    }
+  ],
+  "provenance": {
+    "command": "harnesspin tool-drift --seed 7 --changes 2000 --out results/1119-tool-drift.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T05:42:07Z",
+    "wall_s": 0.011629514
+  },
+  "summary": {
+    "closed_form_undetected": 0.6,
+    "flag_rate_overall": 0.3865,
+    "identical_control_flag_rate": 0.0,
+    "tool_change_undetected_rate": 0.6134999999999999
+  }
+}
