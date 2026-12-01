@@ -193,3 +193,11 @@ Hypothesis (SIMULATED): with 1000 Beta(2,2) tasks, 200 scaffold releases each sh
 Metric: /flips/version_minus_rerun_floor. Expected: between 0.0 and 0.008.
 
 Falsifier: version_minus_rerun_floor above 0.008 or below 0.0 in the seeded run.
+
+## 2026-12-01T07:56:27Z self-inclusion proposal:213dded5cc09b710954c547a7155087ad412f136ff84c237543ebe902ecdb15f
+
+Hypothesis (SIMULATED): with 1000 tasks drawn from a pool of 200 documents, k=5 demonstrations sampled uniformly without replacement from the full pool and seed 7, the fraction of prompts containing the document under test is within 0.02 of k/N = 0.025 (closed form), the exclusion sampler's fraction is exactly 0.0, and two manifests differing only in the pinned sampler-exclusion rule (carried in few_shot.examples_sha256_hex) have different canonical hashes with the gate returning DivergedPinned.
+
+Metric: /leak/self_inclusion_fraction. Expected: between 0.005 and 0.045 (closed form 0.025); exclusion fraction equals 0.0.
+
+Falsifier: unexcluded fraction outside 0.005 to 0.045, exclusion fraction above 0.0, or the two manifests hash identically.

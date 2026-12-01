@@ -1,0 +1,34 @@
+{
+  "config": {
+    "k": 5,
+    "pool": 200,
+    "seed": 7,
+    "tasks": 1000
+  },
+  "leak": {
+    "closed_form": 0.025,
+    "exclusion_fraction": 0.0,
+    "self_inclusion_fraction": 0.023
+  },
+  "manifest": {
+    "hash_excluded": "9cd7f381a3445146f7fe006b79d21ba87275a9e0169d7505609b8e1005300c87",
+    "hash_unexcluded": "9184c7191a986c92682ec291e96ff75e6c98c83c359f9829595d77f5b8b3097f",
+    "hashes_differ": true,
+    "verdict_diverged_pinned": true
+  },
+  "provenance": {
+    "command": "harnesspin self-inclusion --seed 7 --tasks 1000 --pool 200 --k 5 --out results/1366-self-inclusion.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T07:56:40Z",
+    "wall_s": 0.000590141
+  }
+}
