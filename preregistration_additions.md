@@ -201,3 +201,11 @@ Hypothesis (SIMULATED): with 1000 tasks drawn from a pool of 200 documents, k=5 
 Metric: /leak/self_inclusion_fraction. Expected: between 0.005 and 0.045 (closed form 0.025); exclusion fraction equals 0.0.
 
 Falsifier: unexcluded fraction outside 0.005 to 0.045, exclusion fraction above 0.0, or the two manifests hash identically.
+
+## 2026-12-02T10:42:00Z batch-flip proposal:b864cc4bd2b53c5e8f82b258a974857a2531aecd2589e0c3ea16dcae37854f3a
+
+Hypothesis (SIMULATED): with 10000 seeded paired rows (batch size 1 against batched), a genuine behavioural flip probability of 0.002 and an independent spurious label-difference probability of 0.006 per row, the adjudicated genuine share of raw flags is within 0.15 to 0.35 (closed form about 0.25), the raw flag rate exceeds the genuine flip rate by a factor of at least 2.5, and the batch-invariant arm flags 0 rows.
+
+Metric: /flip/adjudicated_share_of_raw. Expected: near 0.25, within 0.15 to 0.35.
+
+Falsifier: adjudicated share outside 0.15 to 0.35, or the batch-invariant arm flags any row, at seed 7.

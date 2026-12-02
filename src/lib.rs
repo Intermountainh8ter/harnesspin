@@ -324,6 +324,7 @@ pub mod tool_drift;
 pub mod scaffold_knob;
 pub mod release_flip;
 pub mod self_inclusion;
+pub mod batch_flip;
 pub mod rank_flip;
 pub mod polarity_floor;
 pub mod overact_floor;
