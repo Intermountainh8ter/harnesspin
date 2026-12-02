@@ -236,6 +236,15 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// SIMULATED request-order and cold-cache flip sources on identical configurations; writes a results JSON.
+    OrderFlip {
+        #[arg(long, default_value_t = 7)]
+        seed: u64,
+        #[arg(long, default_value_t = 10000)]
+        rows: usize,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// SIMULATED few-shot self-inclusion of the document under test; writes a results JSON.
     SelfInclusion {
         #[arg(long, default_value_t = 7)]
@@ -879,6 +888,32 @@ fn main() -> anyhow::Result<()> {
                 "started_at": format!("{yr:04}-{mon:02}-{day:02}T{h:02}:{m:02}:{s:02}Z"),
                 "seeds": [seed],
                 "command": format!("harnesspin batch-flip --seed {seed} --rows {rows} --out {}", out.display()),
+                "hardware": "cpu",
+                "wall_s": t.elapsed().as_secs_f64(),
+                "data_sources": [{"url": "synthetic: seeded generator in-repo", "license": "MIT"}],
+            });
+            std::fs::write(&out, serde_json::to_string_pretty(&res)? + "\n")?;
+        }
+        Cmd::OrderFlip { seed, rows, out } => {
+            let t = std::time::Instant::now();
+            let started = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)?
+                .as_secs();
+            let mut res = harnesspin::order_flip::run(seed, rows);
+            let (d, h, m, s) = (started / 86400, started % 86400 / 3600, started % 3600 / 60, started % 60);
+            let z = d as i64 + 719468;
+            let era = z.div_euclid(146097);
+            let doe = z.rem_euclid(146097);
+            let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365;
+            let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+            let mp = (5 * doy + 2) / 153;
+            let day = doy - (153 * mp + 2) / 5 + 1;
+            let mon = if mp < 10 { mp + 3 } else { mp - 9 };
+            let yr = yoe + era * 400 + (mon <= 2) as i64;
+            res["provenance"] = serde_json::json!({
+                "started_at": format!("{yr:04}-{mon:02}-{day:02}T{h:02}:{m:02}:{s:02}Z"),
+                "seeds": [seed],
+                "command": format!("harnesspin order-flip --seed {seed} --rows {rows} --out {}", out.display()),
                 "hardware": "cpu",
                 "wall_s": t.elapsed().as_secs_f64(),
                 "data_sources": [{"url": "synthetic: seeded generator in-repo", "license": "MIT"}],

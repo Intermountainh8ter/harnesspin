@@ -209,3 +209,11 @@ Hypothesis (SIMULATED): with 10000 seeded paired rows (batch size 1 against batc
 Metric: /flip/adjudicated_share_of_raw. Expected: near 0.25, within 0.15 to 0.35.
 
 Falsifier: adjudicated share outside 0.15 to 0.35, or the batch-invariant arm flags any row, at seed 7.
+
+## 2026-12-02T11:18:02Z order-flip proposal:fc9a43bc63165b99dd4738ea1535d87813b457fd597e6f41f4dd8ec32393cb81
+
+Hypothesis (SIMULATED): with 10000 paired rows of two identical configurations, an independent order-shuffle flip probability of 0.04, a cold-cache flip probability of 0.045 and seed 7, the combined raw flag rate is between 0.07 and 0.10 (closed form 1-(1-0.04)(1-0.045)), below the sum of the two single-factor rates, and the fixed-order warm-cache control flags 0 rows.
+
+Metric: /flag_rate/combined. Expected: between 0.07 and 0.10, below the sum of the single-factor rates.
+
+Falsifier: combined raw flag rate outside 0.07 to 0.10, or at least the sum of the single-factor rates, or any flagged row in the fixed-order warm-cache control.

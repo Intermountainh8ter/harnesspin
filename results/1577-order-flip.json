@@ -1,0 +1,31 @@
+{
+  "config": {
+    "p_cold": 0.045,
+    "p_order": 0.04,
+    "rows": 10000,
+    "seed": 7
+  },
+  "flag_rate": {
+    "closed_form_combined": 0.08320000000000005,
+    "cold_only": 0.0477,
+    "combined": 0.0851,
+    "control_flags": 0,
+    "order_only": 0.0393,
+    "sum_of_single": 0.087
+  },
+  "provenance": {
+    "command": "harnesspin order-flip --seed 7 --rows 10000 --out results/1577-order-flip.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-02T11:18:12Z",
+    "wall_s": 0.00044062
+  }
+}
