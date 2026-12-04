@@ -217,3 +217,11 @@ Hypothesis (SIMULATED): with 10000 paired rows of two identical configurations, 
 Metric: /flag_rate/combined. Expected: between 0.07 and 0.10, below the sum of the single-factor rates.
 
 Falsifier: combined raw flag rate outside 0.07 to 0.10, or at least the sum of the single-factor rates, or any flagged row in the fixed-order warm-cache control.
+
+## 2026-12-04T12:49:58Z run-select proposal:f90bd4e09726d26f22b226654b2533fb260e8f69ccb3a455f211677b095cec2e
+
+Hypothesis (SIMULATED): with 200 tasks, per-task success probabilities drawn from Beta(2,2) for system A (B is A shifted +0.01, clipped to [0,1]), one trial per task per run and 2000 replicates at seed 7, a report that uses one run per system ranks the truly lower system first in 0.35 to 0.45 of replicates (closed form near 0.41; ties count half), and reporting the best of 10 runs per system does not bring that share below 0.30.
+
+Metric: /run_selection/r1/flip_share. Expected: between 0.35 and 0.45; best-of-10 share (/run_selection/r10/flip_share) at or above 0.30.
+
+Falsifier: one-run flip share outside 0.35 to 0.45, or best-of-10 flip share below 0.30.

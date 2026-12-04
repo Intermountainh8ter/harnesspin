@@ -326,6 +326,7 @@ pub mod release_flip;
 pub mod self_inclusion;
 pub mod batch_flip;
 pub mod order_flip;
+pub mod run_select;
 pub mod rank_flip;
 pub mod polarity_floor;
 pub mod overact_floor;

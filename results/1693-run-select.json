@@ -1,0 +1,46 @@
+{
+  "config": {
+    "replicates": 2000,
+    "shift": 0.01,
+    "table": "Beta(2,2)",
+    "tasks": 200,
+    "ties": "count half"
+  },
+  "provenance": {
+    "command": "harnesspin run-select --seed 7 --tasks 200 --replicates 2000 --out results/1693-run-select.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: seeded generator in-repo"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T12:50:09Z",
+    "wall_s": 0.104144587
+  },
+  "run_selection": {
+    "r1": {
+      "flip_share": 0.402,
+      "runs": 1,
+      "strict_flip_share": 0.3765
+    },
+    "r10": {
+      "flip_share": 0.3385,
+      "runs": 10,
+      "strict_flip_share": 0.3055
+    },
+    "r3": {
+      "flip_share": 0.39175,
+      "runs": 3,
+      "strict_flip_share": 0.3625
+    },
+    "r5": {
+      "flip_share": 0.35875,
+      "runs": 5,
+      "strict_flip_share": 0.329
+    }
+  }
+}
